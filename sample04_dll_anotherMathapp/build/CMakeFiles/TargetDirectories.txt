@@ -1,0 +1,4 @@
+C:/Test_Creo_OTK/cmake_code_sample/sample04_dll_anotherMathapp/build/CMakeFiles/another_app.dir
+C:/Test_Creo_OTK/cmake_code_sample/sample04_dll_anotherMathapp/build/CMakeFiles/ALL_BUILD.dir
+C:/Test_Creo_OTK/cmake_code_sample/sample04_dll_anotherMathapp/build/CMakeFiles/ZERO_CHECK.dir
+C:/Test_Creo_OTK/cmake_code_sample/sample04_dll_anotherMathapp/build/math/CMakeFiles/mathdll.dir

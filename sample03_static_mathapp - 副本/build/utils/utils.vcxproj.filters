@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Test_Creo_OTK\cmake_code_sample\sample03_static_mathapp - 副本\utils\print.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Test_Creo_OTK\cmake_code_sample\sample03_static_mathapp - 副本\utils\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{8CE39532-8357-3B56-8866-6268A3F79B28}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

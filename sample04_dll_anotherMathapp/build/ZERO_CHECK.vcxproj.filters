@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Test_Creo_OTK\cmake_code_sample\sample04_dll_anotherMathapp\build\CMakeFiles\05e9598244ac82f4ce6329d71a977ee2\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{FDD8729D-108B-3FBF-9B51-B8F8892458BD}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
